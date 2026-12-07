@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lowestoft Town Hall bid demos
 
-## Getting Started
+Two comparable public sites for the Adjacent Solutions Ltd tender response.
 
-First, run the development server:
+Bid documents: [lowestoft-town-hall-bid](https://github.com/Adjacent-Solutions/lowestoft-town-hall-bid).
+
+| Demo | Path | Purpose |
+|------|------|---------|
+| 1 · Heritage & venue | `/heritage` | Brand-led venue pages, accessibility, hire enquiry, NLHF strip |
+| 2 · Events & booking | `/events` | Events list, ticket enquiry, volunteer CMS at `/events/edit` |
+
+Colours and fonts match [lowestofttowncouncil.gov.uk](https://lowestofttowncouncil.gov.uk/):
+
+- Burgundy `#9e0b0f`
+- Deep navy `#00355f`
+- Teal `#00607b`
+- Soft blue `#7ca9c3`
+- Petrol `#27565f`
+- Cream `#f7e4ab`
+- Gabarito (headlines) + Roboto (body)
+
+## Run locally
 
 ```bash
+cd demos
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Deploy the `demos` folder to Vercel or Cloudflare Pages, then put the public URLs into the proposal:
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Demo 1: `https://YOUR_DOMAIN/heritage`
+- Demo 2: `https://YOUR_DOMAIN/events`

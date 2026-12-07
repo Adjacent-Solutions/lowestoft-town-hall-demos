@@ -1,26 +1,121 @@
 @import "tailwindcss";
 
 :root {
+  /* Lowestoft Town Council site tokens */
+  --ltc-red: #9e0b0f;
+  --ltc-dkblue: #00355f;
+  --ltc-teal: #00607b;
+  --ltc-blue: #7ca9c3;
+  --ltc-petrol: #27565f;
+  --ltc-cream: #f7e4ab;
+  --ltc-grey: #efefef;
+  --ltc-ink: #1a1a1a;
+  --ltc-muted: #4d4d4d;
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: var(--ltc-ink);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ltc-red: var(--ltc-red);
+  --color-ltc-dkblue: var(--ltc-dkblue);
+  --color-ltc-teal: var(--ltc-teal);
+  --color-ltc-blue: var(--ltc-blue);
+  --color-ltc-petrol: var(--ltc-petrol);
+  --color-ltc-cream: var(--ltc-cream);
+  --color-ltc-grey: var(--ltc-grey);
+  --color-ltc-ink: var(--ltc-ink);
+  --color-ltc-muted: var(--ltc-muted);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-headline);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-headline), var(--font-body), system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0.01;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ken-burns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes soft-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.8s ease-out both;
+}
+
+.animate-fade-up-delay {
+  animation: fade-up 0.9s ease-out 0.15s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fade-up 0.9s ease-out 0.3s both;
+}
+
+.hero-media {
+  animation: ken-burns 18s ease-out forwards;
+}
+
+.nlhf-strip {
+  background:
+    linear-gradient(90deg, var(--ltc-cream) 0%, #fff8e4 50%, var(--ltc-cream) 100%);
+}
+
+.site-grain {
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(124, 169, 195, 0.18), transparent 45%),
+    radial-gradient(ellipse at 80% 0%, rgba(158, 11, 15, 0.08), transparent 40%),
+    linear-gradient(180deg, #fff 0%, var(--ltc-grey) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay,
+  .animate-fade-up-delay-2,
+  .hero-media {
+    animation: none;
+  }
 }
