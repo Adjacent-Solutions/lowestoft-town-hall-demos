@@ -18,8 +18,7 @@ export default function EventsPage() {
         <div
           className="hero-media absolute inset-0 bg-cover bg-center opacity-40"
           style={{
-            backgroundImage:
-              "url(https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1600&q=80)",
+            backgroundImage: "url(/images/maritime-heritage.jpg)",
           }}
           role="img"
           aria-label="Audience at a community event"

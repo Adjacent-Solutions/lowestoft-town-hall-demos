@@ -38,8 +38,7 @@ export default function HeritagePage() {
         <div
           className="hero-media absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage:
-              "url(https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/05/Lowestoft-Town-Hall.jpg)",
+            backgroundImage: "url(/images/town-hall-hero.jpg)",
           }}
           role="img"
           aria-label="Lowestoft Town Hall exterior"
@@ -153,8 +152,7 @@ export default function HeritagePage() {
             <div
               className="absolute inset-0 bg-cover bg-center opacity-70"
               style={{
-                backgroundImage:
-                  "url(https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=1200&q=80)",
+                backgroundImage: "url(/images/council-chamber.jpg)",
               }}
               role="img"
               aria-label="Sunlit historic interior with tall windows"
