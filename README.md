@@ -4,10 +4,12 @@ Two comparable public sites for the Adjacent Solutions Ltd tender response.
 
 Bid documents: [lowestoft-town-hall-bid](https://github.com/Adjacent-Solutions/lowestoft-town-hall-bid).
 
-| Demo | Path | Purpose |
-|------|------|---------|
-| 1 · Heritage & venue | `/heritage` | Brand-led venue pages, accessibility, hire enquiry, NLHF strip |
-| 2 · Events & booking | `/events` | Events list, ticket enquiry, volunteer CMS at `/events/edit` |
+Live site: **https://demo.adjacents.co.uk**
+
+| Demo | Path | Live URL | Purpose |
+|------|------|----------|---------|
+| 1 · Heritage & venue | `/heritage` | https://demo.adjacents.co.uk/heritage | Brand-led venue pages, accessibility, hire enquiry, NLHF strip |
+| 2 · Events & booking | `/events` | https://demo.adjacents.co.uk/events | Events list, ticket enquiry, volunteer CMS at [`/events/edit`](https://demo.adjacents.co.uk/events/edit) |
 
 Colours and fonts match [lowestofttowncouncil.gov.uk](https://lowestofttowncouncil.gov.uk/):
 
@@ -28,9 +30,11 @@ npm run dev
 
 Open http://localhost:3000
 
-## Deploy
+## Live deployment
 
-Deploy the `demos` folder to Vercel or Cloudflare Pages, then put the public URLs into the proposal:
+Deployed on Vercel at **https://demo.adjacents.co.uk**:
 
-- Demo 1: `https://YOUR_DOMAIN/heritage`
-- Demo 2: `https://YOUR_DOMAIN/events`
+- Overview: `https://demo.adjacents.co.uk`
+- Demo 1 (Heritage & venue): `https://demo.adjacents.co.uk/heritage`
+- Demo 2 (Events & booking): `https://demo.adjacents.co.uk/events`
+- Volunteer CMS: `https://demo.adjacents.co.uk/events/edit`
